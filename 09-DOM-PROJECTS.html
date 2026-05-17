@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           09-DOM-PROJECTS
+        </title> 
+        <style>
+            
+        </style>
+
+    </head>
+    <body>
+        <p>YouTube Subscribe Button</p>
+       <button onclick="press();" 
+        class="subs">
+        Subscribe
+       </button>
+       <input placeholder="Cost of Order" class="cost" onkeydown="keypress();">
+       <button onclick="calculate();">
+            Calculate
+       </button>
+       <p class="js-cost"></p>
+       
+       
+    </body>
+    <script>
+        function keypress(){
+            if(event.key==='Enter'){
+                calculate();
+            }
+        }
+       function press(){
+            const xElement=document.querySelector('.subs')
+            if(xElement.innerText==='Subscribe'){
+            xElement.innerHTML='Subscribed';
+            }
+            else{
+                xElement.innerHTML='Subscribe';
+            }
+       }
+       function calculate(){
+        let cost=document.querySelector('.cost').value
+        if(cost<40){
+          newc=Number(cost);
+          document.querySelector('.js-cost').innerHTML= ` $${newc+10}`
+        }
+        else{
+             document.querySelector('.js-cost').innerHTML= document.querySelector('.cost').value;
+        }
+    }
+    </script>
+ 
+</html>

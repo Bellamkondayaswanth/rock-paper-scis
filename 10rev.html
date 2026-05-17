@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           09-DOM-PROJECTS
+        </title> 
+        <style>
+            .subs{
+                display: block;
+                margin-bottom:10px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <p>YouTube Subscribe Button</p>
+       <button onclick="sus()"
+        class="subs">Subscribe</button>
+       <input placeholder="Cost of Order" class="cost" onkeydown="keypress();">
+       <button onclick="calculate();">
+            Calculate
+       </button>
+       <p class="js-cost"></p>
+       
+       
+    </body>
+    <script>
+        function sus(){
+            if(document.querySelector('.subs').innerHTML === 'Subscribe'){
+                document.querySelector('.subs').innerHTML = 'Subscribed';
+            }
+            else{
+                document.querySelector('.subs').innerHTML='Subscribe';
+        
+            }
+        }
+          
+        function calculate(){
+           let v= document.querySelector('.cost').value;
+           let val=Number(v);
+           if(val<40){
+            val=val+10;
+           }
+           document.querySelector('.js-cost').innerHTML=`$${val}`;
+        }
+            
+    </script>
+ 
+</html>

@@ -1,0 +1,91 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "island",
+            "request": "launch",
+            "mainClass": "island",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "Sdot",
+            "request": "launch",
+            "mainClass": "Sdot",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "Linked",
+            "request": "launch",
+            "mainClass": "Linked",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "main",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "Dll",
+            "request": "launch",
+            "mainClass": "Dll",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "LinkedList",
+            "request": "launch",
+            "mainClass": "LinkedList",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "Classroom",
+            "request": "launch",
+            "mainClass": "Classroom",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "Hashmap",
+            "request": "launch",
+            "mainClass": "Hashmap",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "hashset",
+            "request": "launch",
+            "mainClass": "hashset",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "java",
+            "name": "LL",
+            "request": "launch",
+            "mainClass": "LL",
+            "projectName": "javascript_42ed7a60"
+        },
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Open 09-rock-paper-scissor.html",
+            "file": "c:\\Users\\saiya\\OneDrive\\Desktop\\javascript\\09-rock-paper-scissor.html"
+        }
+    ]
+}

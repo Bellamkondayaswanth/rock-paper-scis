@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           12 to do list
+        </title> 
+        <style>
+            .box{
+                padding-top:10px;
+                padding-bottom: 10px;
+                padding-left: 6px;
+            }
+            .dates{
+                background-color: red;
+                padding-left:30px;
+                padding-right:30px;
+                padding-top:12px;
+                padding-bottom: 12px;
+                border:none;
+                cursor:pointer;
+                color:white;
+            }
+            .box1{
+                padding-top:10px;
+                padding-bottom: 10px;
+                padding-left: 6px;
+            }
+           
+            .para {
+                font-family: monospace;
+                white-space: pre;
+            }
+            .delete{
+                background-color: rgb(165, 156, 156);
+                padding-left:20px;
+                padding-right:27px;
+                padding-top:12px;
+                padding-bottom: 12px;
+                border:none;
+                cursor:pointer;
+                color:white;
+            }
+            .result{
+                width:180px;
+                display:inline-block;
+            }
+            .result1{
+                width:123px;
+                display:inline-block;
+            }
+            
+            
+
+
+            
+           
+        </style>
+    </head>
+    <body>
+        <p> Todo list prac1</p>
+        <input type="text" placeholder="Todoname">
+        <button>add</button>
+        <p>todo list prac2</p>
+        <input type="text" placeholder="Todoname">
+        <button>add</button>
+        <p> Todo list</p>
+        
+        <input type="text" placeholder="Todoname" class="box">
+        <input type="date" placeholder="dd-mm-yyyy" class="box1">
+        <button class="dates" onclick="add();">
+        Add
+        </button>
+        <p class="dis">
+
+        </p>
+    </body>
+    <script src="11-todo-list.js">
+    </script>
+ 
+</html>

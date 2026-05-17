@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Info System</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        #student-card {
+            border: 2px solid #333;
+            padding: 15px;
+            width: 250px;
+            margin-top: 20px;
+            display: none; /* Hidden until data is loaded */
+            background-color: #f9f9f9;
+        }
+        button { padding: 10px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h2>Student Information System</h2>
+    <button onclick="loadStudent()">Load Student Details</button>
+
+    <div id="display" style="margin-top:30px">
+      
+    </div>
+
+    <script>
+        function loadStudent() {
+           fetch('student.json')
+            .then(res => res.json())
+            .then(data =>{
+                document.getElementById('display').innerHTML="<strong>Name:</strong>"+data.name+"<br>"+"Age: " + data.age + "<br>" +
+                        "Course: " + data.course;
+            }
+
+            )
+        }
+    </script>
+</body>
+</html>

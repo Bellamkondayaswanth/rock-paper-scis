@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           10-DOM-PROJECTS
+        </title> 
+        <style>
+            body{
+                font-family:Arial, Helvetica, sans-serif;
+                font-style:oblique;
+            }
+            .subs{
+                background-color:black;
+                color:white;
+                font-weight:bold;
+                border-radius:18px;
+                padding:4px;
+                display:block;
+                margin-bottom:25px;
+                font-size:11px;
+                padding-left: 12px;
+                padding-right:12px;
+                border:none;
+                cursor:pointer;
+                padding-top:7px;
+                padding-bottom:7px;
+            }
+            
+            .cost{
+                padding-top: 8px;
+                padding-bottom: 8px;
+                padding-left:5px;
+            }
+            .calc{
+                padding-top: 10px;
+                padding-bottom:10px;
+                padding-left: 10px;
+                padding-right: 10px;
+                background-color: rgb(255, 0, 0);
+                color:white;
+                border:none;
+                cursor:pointer;
+            }
+            .subscribed{
+                background-color: rgb(228, 222, 222);
+                color:black;
+            }
+            .yt{
+                font-size: 14px;
+            }
+            
+        </style>
+
+    </head>
+    <body>
+        <p class="yt">YouTube Subscribe Button</p>
+       <button onclick="press();" 
+        class="subs">
+        Subscribe
+       </button>
+       <p>Amazon Shipping</p>
+       <p>Order under $40 =$10 shipping<p>
+        <p>Order over $40 = $0 shipping</p>
+       <input placeholder="Cost of Order" class="cost" onkeydown="keypress();">
+       <button onclick="calculate();" class="calc">
+            Calculate
+       </button>
+       <p class="js-cost"></p>
+       
+       
+    </body>
+    <script>
+        function keypress(){
+            if(event.key==='Enter'){
+                calculate();
+            }
+        }
+       function press(){
+            const xElement=document.querySelector('.subs')
+            if(xElement.innerText==='Subscribe'){
+            xElement.innerHTML='Subscribed';
+            xElement.classList.add('subscribed');
+            }
+            else{
+                xElement.classList.remove('subscribed');
+                xElement.innerHTML='Subscribe';
+            }
+       }
+       function calculate(){
+        let cost=document.querySelector('.cost').value
+        if(cost<40){
+          newc=Number(cost);
+          document.querySelector('.js-cost').innerHTML= ` $${newc+10}`
+        }
+        else{
+            let num=document.querySelector('.cost').value;
+            num=Number(num);
+             document.querySelector('.js-cost').innerHTML=`$${num}`;
+        }
+    }
+    </script>
+ 
+</html>

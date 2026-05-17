@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           07Rock paper scissors
+        </title> 
+
+    </head>
+    <body>
+       <p> Rock paper scissors</p>
+       <button onclick="playgame('rock')">
+        Rock 
+       </button>
+       <button onclick="playgame('paper')">
+        paper
+       </button>
+       <button onclick="playgame('scissors')">
+        scissors
+       </button>
+       <p>
+         <a href="" target="_blank">click here</a> to view
+        </p>
+    </body>
+    <script>
+        let number;
+        
+        function playgame(variable1){
+               
+                number=Math.random();
+                if(variable1==='rock'){
+                    if(number<=(1/3)){
+                        console.log('computer picked rock');
+                        console.log('tie');
+                        alert('you picked Rock.computer picked Rock.Tie')
+                    }
+                    else if(number<=(2/3)){
+                        console.log('computer picked paper');
+                        console.log('you lost');
+                        alert('you picked Rock.computer picked paper. You Lost')
+                    }
+                    else{
+                        console.log('computer picked scissors');
+                        console.log('you won');
+                        alert('you picked Rock.computer picked scissors. You Won')
+                    }
+                }
+                else if(variable1==='paper'){
+                    if(number<=(1/3)){
+                        console.log('computer picked rock');
+                        console.log('you won');
+                        alert('you picked Paper.computer picked Rock.You Won')
+                    }
+                    else if(number<=(2/3)){
+                        console.log('computer picked paper');
+                        console.log('tie');
+                        alert('you picked Paper.computer picked Paper.Tie')
+                        
+                    }
+                    else{
+                        console.log('computer picked scissors');
+                        console.log('you lost');
+                        alert('you picked Paper.computer picked Rock.You Lost')
+                    }
+                }
+                else{     
+                    if(number<=(1/3)){
+                        console.log('computer picked rock');
+                        console.log('you lost');
+                        alert('you picked Scissors.computer picked Rock.You Lost')
+                    }
+                    else if(number<=(2/3)){
+                        console.log('computer picked paper');
+                        console.log('you won');
+                        alert('you picked Scissors.computer picked Paper.You Won')
+                    }
+                    else{
+                        console.log('computer picked scissors');
+                        console.log('tie');
+                        alert('you picked Scissors.computer picked Scissors.Tie')
+                    }
+                }
+            
+      
+       
+        
+        
+            
+        }   
+                    
+    </script>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           12-Rock paper scissors
+        </title> 
+        <link rel="stylesheet" href="12-rock-paper-scissors.css">
+           
+            
+        
+
+    </head>
+    <body>
+       <p style="color:white"> Rock paper scissors</p>
+       <div class="images">
+            <div > 
+                <button onclick="playgame('rock')",onkeydown="ransom()", class="rbu">
+                    <img src="rock-emoji.png" class="Rock">
+                </button>
+            </div>
+            <div class="imgp">
+                <button onclick="playgame('paper')",onkeydown="ransom()", class="rbu">
+                    <img src="paper-emoji.png" class="Paper">
+                </button>
+            </div>
+            <div class="imgp">
+                <button onclick="playgame('scissors')",onkeydown="ransom()", class="rbu">
+                    <img src="scissors-emoji.png" class="Scissors">
+                </button>
+            </div>
+      </div>
+       
+       
+       <p class="js-result">
+
+       </p>
+        <p class="js-moves">
+
+        </p>
+       <p class="js-score" style="color:white">
+        Wins:0,Loses:0,Tie:0
+       </p>
+       
+       <button onclick="score.wins=0,score.loses=0,score.tie=0,localStorage.removeItem('scre'),document.querySelector('.js-score').innerHTML= `wins:${0},loses:${0},tie ${0}`;"> Reset score </button>
+       <button onclick="Autoplay()" class="auto">Auto play</button>       
+         
+        
+    </body>
+    <script src="12-rock-paper-scissors.js"></script>
+                    
+    
+
+</html>

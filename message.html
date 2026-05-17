@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           message
+        </title> 
+
+    </head>
+    <body>
+       <button onclick="fun();">add </button>
+        <button onclick="finn();">remove </button>
+       <p class="loki"></p>
+    </body>
+    <script>
+        let id;
+        function finn(){
+            if(added>0){
+                added--;
+                document.title=`${added} new messages`;
+                setTimeout(fin,2000);
+
+            }
+
+        }
+        function fin(){
+            document.title='App';
+        
+        }    
+        let added=0;
+        function fun(){
+             added++;
+            if(added>0){
+               
+            document.title=`${added} new messages`;
+            setTimeout(fin,2000);
+                
+            }
+             
+        }
+        
+                    
+    </script>
+
+</html>

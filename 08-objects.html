@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           8-objects
+        </title> 
+
+    </head>
+    <body>
+       
+    </body>
+    <script>
+     const obj={
+        name:'reebok',
+        price:2399,
+        'delievery-oil':34,
+        height:{
+            arms:24
+        },
+        weight: {
+            arms:98
+        }
+     };  
+     console.log(obj.name);        
+     obj.name='puma';    
+     console.log(obj.arms);  
+     obj.discount='10%';
+     console.log(obj);
+     delete obj.discount;
+     console.log(obj);
+     console.log(obj['delievery-oil']);
+     console.log(obj['height']);
+</script>
+ 
+</html>

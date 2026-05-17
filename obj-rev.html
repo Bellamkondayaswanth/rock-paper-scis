@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           08-Rock paper scissors
+        </title> 
+
+    </head>
+    <body>
+       <p> Rock paper scissors</p>
+       <button onclick="playgame('rock')">
+        Rock 
+       </button>
+       <button onclick="playgame('paper')">
+        paper
+       </button>
+       <button onclick="playgame('scissors')">
+        scissors
+       </button>
+       <button onclick="scores.win=0,scores.lose=0,scores.tie=0,localStorage.removeItem('score')">Reset score</button>
+       <p>
+         <a href="" target="_blank">click here</a> to view
+        </p>
+    </body>
+    <script>
+       
+        
+        let scores={
+            win:0,lose:0,tie:0
+        };
+       
+        let number;
+        let result;
+        function playgame(variable1){
+                let jso=JSON.parse(localStorage.getItem('score'));
+                if(jso==null){
+                    win=0;
+                    lose=0;
+                    tie=0;
+
+                }
+                else{
+                    scores=jso;
+                }
+                
+                number=Math.random();
+                if(variable1==='rock'){
+                    if(number<=(1/3)){
+                        console.log('computer picked rock');
+                        console.log('tie');
+                        
+                        result='tie';
+                        computerMove='rock';
+                    }
+                    else if(number<=(2/3)){
+                        console.log('computer picked paper');
+                        console.log('you lost');
+                        
+                        computerMove='paper';
+                        result='lose';
+                    }
+                    else{
+                        console.log('computer picked scissors');
+                        console.log('you won');
+                        
+                       computerMove='scissors';
+
+                         result='win';
+                    }
+                }
+                else if(variable1==='paper'){
+                    if(number<=(1/3)){
+                        console.log('computer picked rock');
+                        console.log('you won');
+                        
+                        computerMove='rock';
+                         result='win';
+                    }
+                    else if(number<=(2/3)){
+                        console.log('computer picked paper');
+                        console.log('tie');
+                      
+                        computerMove='paper';
+                        result='tie';
+                        
+                    }
+                    else{
+                        console.log('computer picked scissors');
+                        console.log('you lost');
+                       
+                        computerMove='scissors';
+
+                        result='lose';
+                
+                        
+                        
+                    }
+                }
+                else{     
+                    if(number<=(1/3)){
+                        console.log('computer picked rock');
+                        console.log('you lost');
+                       
+                        computerMove='rock';
+                        result='lose';
+                    }
+                        
+                    
+                    else if(number<=(2/3)){
+                        console.log('computer picked paper');
+                        computerMove='paper';
+                       
+                       
+                        
+                         result='win'; 
+                        
+                    }
+                    else{
+                        console.log('computer picked scissors');
+                        console.log('tie');
+                        
+                       
+                         result='tie';
+                         computerMove='scissors';
+
+                        
+                    }
+
+                }
+                if(result=='win'){
+                    scores.win++;
+                }
+                else if(result=='lose'){
+                    scores.lose++;
+                }
+                else{
+                    scores.tie++;
+                }
+                let obje=JSON.stringify(scores);
+                localStorage.setItem('score',obje);
+                alert(`Your move : ${variable1} computer: ${computerMove}  you: ${result}\n win:${scores.win} lose:${scores.lose} tie:${scores.tie}:`);
+
+
+            }
+            
+      
+       
+        
+        
+            
+        
+                    
+    </script>
+
+</html>

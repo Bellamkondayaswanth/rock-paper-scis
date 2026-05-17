@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            reg
+        </title> 
+        <style>
+            .con1{
+                display:flex;
+                flex-direction:column;
+                height:500px;
+               
+                justify-content:center;
+                align-items:center;
+                
+            }
+            .con2{
+                margin-bottom:20px;
+            }
+            .user{
+                border-radius: 10px;
+                height:30px;
+                padding-left:5px;
+        
+            }
+            .pass{
+                border-radius: 10px;
+                height:30px;
+                padding-left:5px;
+            }
+            .con3{
+                border: 2px solid;
+                padding:50px;
+                border-radius: 20px;
+                padding-bottom: 60px;
+                background-color: rgb(136, 136, 136);
+                z-index:200;
+            }
+            .log{
+                width:170px;
+                border-radius:10px;
+                height:30px;
+                background-color: rgb(185, 122, 14);
+                
+            }
+            body{
+                background-color: rgb(244, 244, 174);
+                background-image: url("bang-pic.jpg");
+            }
+
+
+            
+           
+        </style>
+    </head>
+    <body>
+        <div class="con1">
+            <div class="con3">
+            <div class="con2">
+                <input type="text" placeholder="Username" class="user">
+            </div>
+            <div class="con2">
+                <input type="password" placeholder="Password" class="pass">
+            </div>
+            <div>
+                <button class="log" onclick="login();">Login</button>
+            </div>
+            </div>
+         </div>
+        
+        
+        
+        
+    </body>
+    <script >
+        let arr=[];
+        function login(){
+            let un=document.querySelector('.user').value;
+            let ps=document.querySelector('.pass').value;
+            let i=0;
+            while(i<arr.length){
+                if(arr[i].un===un){
+                    if(arr[i].ps===ps){
+                        alert('login succesfull');
+                         document.querySelector('.user').value='';
+                        document.querySelector('.pass').value='';
+                        break;
+                    }
+                    else{
+                        alert('wrong password');
+                    }
+                    
+                }
+                i++;
+            }
+            let j=0;
+            const found=0;
+            while(j<arr.length){
+                if(arr[j].un===un){
+                    found=1;
+                    
+                }
+                j++
+            }
+            if(found!=1){
+                if((un.length>10)&&(ps.length>10)){
+                    alert('login successfull');
+                    arr.push({un,ps});
+                    }
+                    else{
+                        if(un.length<10){
+                            alert('us<10');
+                        }
+                        if(ps.length<10){
+                            alert('ps<10');
+                        }
+                    }
+            }
+            console.log(arr);
+            
+            
+
+
+
+            document.querySelector('.user').value='';
+            document.querySelector('.pass').value='';
+            
+        }
+    </script>
+ 
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Chess Board
+        </title>
+        <style>
+            .chess{
+                display:flex;
+                flex-direction:column;
+                width:300px;
+                border: solid;
+                margin-left:600px
+            }
+            .bla{
+                background-color: black;
+            }
+            .white{
+                background-color: wheat;
+            }
+            .num{
+                display: grid;
+                grid-template-columns: 100px 100px 100px;
+                row-gap: 2px;
+                column-gap:2px;
+            }
+            button{
+                width:100px;
+                height:100px;
+                background-color: blueviolet;
+            }
+            input{
+                height:50px;
+                width:98%;
+            }
+            .c1{
+                margin-bottom: 10px;
+            }
+        </style>
+    </head>
+    <body>
+       <div class="chess">
+        <div class="c1"><input type="text" id="display"></div>
+        <div class="num">
+            <button onclick="press('1')">1</button>
+          <button onclick="press('2')">2</button>
+          <button onclick="press('3')">3</button>
+          <button onclick="press('4')">4</button>
+          <button onclick="press('5')">5</button>
+          <button onclick="press('6')">6</button>
+          <button onclick="press('7')">7</button>
+          <button onclick="press('8')">8</button>
+          <button onclick="press('9')">9</button>
+          <button onclick="press('0')">0</button>
+          <button onclick="press('+')">+</button>
+          <button onclick="press('-')">-</button>
+          <button onclick="press('*')">*</button>
+          <button onclick="press('/')">/</button>
+          <button onclick="calcu()">=</button>
+            <button onclick="calc()">C</button>
+
+          
+       </div>
+        </div>
+          
+          
+       <script>
+       
+        function press(a){
+             let d=document.getElementById('display').value;
+            d=d+a;
+            document.getElementById('display').value=d;
+        }
+        function calcu(){
+            let d=document.getElementById('display').value;
+            document.getElementById('display').value=eval(d);
+        }
+         function calc(){
+            
+            document.getElementById('display').value=" ";
+        }
+        
+
+       </script>
+    </body>
+</html>

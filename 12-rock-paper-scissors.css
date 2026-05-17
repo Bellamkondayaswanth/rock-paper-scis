@@ -1,0 +1,34 @@
+
+        
+                body{
+                    background-color:rgb(25, 25, 25) ;
+                }
+                .images{
+                    display:flex;
+                    flex-direction:row;
+                    width: 300px;
+                    justify-content: space-between;
+                }
+                .Rock,.Paper,.Scissors{
+                    width:40px;
+                    height:40px;
+                    
+                }
+                .rbu{
+                    border-radius:50px;
+                    padding:25px;
+                    background-color: rgb(25, 25, 25);
+                    border-color:white;
+
+                }
+                .js-moves,.js-result,.js-score{
+                    color:white;
+                }
+                .op-em{
+                    height:40px;
+                    width:40px;
+                }
+                
+        
+    
+        
